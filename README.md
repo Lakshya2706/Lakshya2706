@@ -115,13 +115,40 @@ End-to-end product ownership, requirements definition, UI/UX design, AI-assisted
 
 ---
 
-### 💬 Loop Feedback
+### 🔄 Loop — Internal Feedback Management Software
 
-`Customer Experience` `Business Operations` `PHP`
+`Product Operations` `Issue Tracking` `AI-Assisted Development`
 
-A digital feedback collection solution designed to support structured feedback management and continuous improvement
+🟢 **Deployed & In Use** | 🔒 Private Source Code
 
-> These applications are proprietary business projects. Source code remains private to protect company intellectual property and confidentiality
+An internal feedback management platform developed to centralise software issues, streamline developer collaboration and manage issue resolution through a structured review and approval workflow.
+
+**Key Features**
+- Screenshot-based issue reporting and product/project-level organisation
+- Developer assignments and P1–P3 priority management
+- Discussion history and automated email notifications
+- Structured workflow: Open → Ready for Review → Approved
+- Admin management and responsive mobile-friendly interface
+
+**My Contribution**
+
+End-to-end product ownership, requirements definition, workflow design, AI-assisted frontend and backend development, hosting and domain configuration, automated deployment, testing and continuous refinement based on team feedback.
+
+**Technology Stack**
+
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)](https://vite.dev/)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)](https://cpanel.net/)
+[![BigRock](https://img.shields.io/badge/BigRock-374151?style=flat-square)](https://www.bigrock.in/)
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-343541?style=flat-square)](https://chatgpt.com/)
+[![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square)](https://openai.com/codex/)
+
+*Proprietary internal application. Source code and company data remain confidential.*
 
 ---
 
