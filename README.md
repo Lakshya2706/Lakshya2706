@@ -41,8 +41,7 @@ I combine product strategy, commercial understanding and hands-on product buildi
 
 `HealthTech` `Clinical Digitisation` `AI-Assisted Development`
 
-![Status](https://img.shields.io/badge/Status-Deployed%20%7C%20Under%20Refinement-2E8B57?style=flat-square)
-![Source](https://img.shields.io/badge/Source_Code-Private-555555?style=flat-square)
+🟢 **Deployed · Under Refinement** | 🔒 Private Source Code
 
 A responsive web application developed for Bliss Now Integrative Clinic to replace paper-based osteopathic assessments with a structured digital clinical workflow.
 
@@ -57,15 +56,15 @@ End-to-end product ownership, requirements analysis, UI/UX design, AI-assisted d
 
 **Technology Stack**
 
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Vinext](https://img.shields.io/badge/Vinext-000000?style=flat-square)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
-![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square)
-![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-374151?style=flat-square)
-![jsPDF](https://img.shields.io/badge/jsPDF-BB3333?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![Vinext](https://img.shields.io/badge/Vinext-000000?style=flat-square)](https://github.com/cloudflare/vinext)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/workers/)
+[![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square)](https://developers.cloudflare.com/d1/)
+[![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-374151?style=flat-square)](https://orm.drizzle.team/)
+[![jsPDF](https://img.shields.io/badge/jsPDF-BB3333?style=flat-square)](https://github.com/parallax/jsPDF)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
+[![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square)](https://openai.com/codex/)
 
 *Proprietary application. Source code and clinical data remain confidential.*
 
@@ -75,8 +74,7 @@ End-to-end product ownership, requirements analysis, UI/UX design, AI-assisted d
 
 `Business Automation` `Lead Management` `AI-Assisted Development`
 
-![Status](https://img.shields.io/badge/Status-Live%20%26%20In%20Use-2E8B57?style=flat-square)
-![Source](https://img.shields.io/badge/Source_Code-Private-555555?style=flat-square)
+🟢 **Live & In Use** | 🔒 Private Source Code
 
 [![View Live Application](https://img.shields.io/badge/View-Live_Application-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://event.blissnowlife.com/)
 
@@ -102,16 +100,16 @@ End-to-end product ownership, requirements definition, UI/UX design, AI-assisted
 
 **Technology Stack**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-188038?style=flat-square&logo=googlesheets&logoColor=white)
-![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
-![GoDaddy](https://img.shields.io/badge/GoDaddy-097B80?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white)](https://developers.google.com/apps-script)
+[![Google Sheets](https://img.shields.io/badge/Google%20Sheets-188038?style=flat-square&logo=googlesheets&logoColor=white)](https://workspace.google.com/products/sheets/)
+[![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)](https://cpanel.net/)
+[![GoDaddy](https://img.shields.io/badge/GoDaddy-097B80?style=flat-square)](https://www.godaddy.com/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Claude](https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square)](https://claude.ai/)
 
 *Live production application — please explore the interface without submitting test registrations. Source code and registration data remain confidential.*
 
