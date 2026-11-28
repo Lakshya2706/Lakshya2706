@@ -71,11 +71,51 @@ End-to-end product ownership, requirements analysis, UI/UX design, AI-assisted d
 
 ---
 
-### 📋 Event Registration Tool
+### 📋 Bliss Now — Event Registration Tool
 
-`Business Automation` `Event Operations` `HTML`
+`Business Automation` `Lead Management` `AI-Assisted Development`
 
-A digital registration application designed to streamline participant registration and structured event data collection
+![Status](https://img.shields.io/badge/Status-Live%20%26%20In%20Use-2E8B57?style=flat-square)
+![Source](https://img.shields.io/badge/Source_Code-Private-555555?style=flat-square)
+
+[![View Live Application](https://img.shields.io/badge/View-Live_Application-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white)](https://event.blissnowlife.com/)
+
+A branded, mobile-first event registration application developed for Bliss Now Integrative Clinic to centralise attendee data, streamline lead management and simplify WhatsApp follow-ups.
+
+**Key Features**
+- Branded digital registration with QR code access and marketing consent
+- Automated Google Sheets integration and structured lead tracking
+- One-click WhatsApp follow-up and lead status management
+- Spam filtering, input validation and live reporting dashboard
+
+**My Contribution**
+
+End-to-end product ownership, requirements definition, UI/UX design, AI-assisted development, backend integration, DNS and hosting configuration, automated deployment and testing.
+
+**Initial Results**
+
+| Registrations | WhatsApp Opt-ins | Insurance Details Captured |
+| :---: | :---: | :---: |
+| **36** | **29** | **9** |
+
+*Initial results as of 28 November 2026, potentially including test entries.*
+
+**Technology Stack**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-188038?style=flat-square&logo=googlesheets&logoColor=white)
+![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square&logo=cpanel&logoColor=white)
+![GoDaddy](https://img.shields.io/badge/GoDaddy-097B80?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude%20AI-D97757?style=flat-square)
+
+*Live production application — please explore the interface without submitting test registrations. Source code and registration data remain confidential.*
+
+---
 
 ### 💬 Loop Feedback
 
