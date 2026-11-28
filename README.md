@@ -1,144 +1,133 @@
-# Hi, I'm Lakshya Jain 👋
+<h1 align="center">Lakshya Jain</h1>
 
-### Product Management | Program Management | Hands-on Product Building
+<h3 align="center">
+Product Management | Technology | Business Strategy
+</h3>
 
-*Bridging business strategy, technology and execution.*
+<p align="center">
+From business problems to working digital products.
+</p>
 
-📍 Dubai, United Arab Emirates  
-🎓 MBA in International Business — Curtin University Dubai
+<p align="center">
+📍 Dubai, UAE &nbsp; | &nbsp; 🎓 MBA Candidate — Curtin University Dubai
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/lakshya-jain-23b843210/)
+<p align="center">
+<a href="https://www.linkedin.com/in/lakshya-jain-23b843210/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+</p>
 
 ---
 
 ## About Me
 
-I'm a Product, Project and Program Management professional with 3+ years of experience across B2B SaaS, ERP, digital marketplaces and technology-enabled business operations.
+Product, Project and Program Management professional with 3+ years of experience across B2B SaaS, ERP, digital marketplaces and technology-enabled business operations.
 
-With an academic background in Information Technology and an ongoing MBA in International Business, I enjoy working at the intersection of business strategy, product development and technology.
+I combine product strategy, commercial understanding and hands-on product building to turn real-world business challenges into practical digital solutions.
 
-Beyond managing products and cross-functional teams, I also build internal digital tools that address real-world operational challenges.
-
-My interests include:
-
-- B2B SaaS and ERP platforms
-- Product strategy and development
-- Business process automation
-- Healthcare and wellness technology
-- Digital transformation
-- Data-driven decision-making
+| Experience | Career Highlights |
+| :--- | :--- |
+| **3+ Years** | Product, project and program management |
+| **AED 1.3M+** | B2B project portfolios managed |
+| **40+** | Concurrent B2B projects at Benchkart |
+| **10–12 Members** | Cross-functional product team leadership |
 
 ---
 
-## Selected Projects
+## Selected Products & Applications
 
-A selection of digital applications and business tools I have been working on.
+### 🩺 Osteopathic Assessment Tool
 
-### 01. Osteopathic Assessment Tool
+`HealthTech` `Clinical Digitisation` `TypeScript`
 
-**Healthcare Technology | Clinical Digitisation**
+A mobile- and tablet-friendly clinical assessment application designed to simplify osteopathic consultations and documentation.
 
-A mobile- and tablet-friendly digital assessment application designed to streamline osteopathic consultations and clinical documentation.
-
-Key features:
-- Digital clinical assessments
+- Structured digital assessments
 - Interactive body mapping
 - Symptom documentation
 - Clinical report export
 
-**Technology:** TypeScript
+### 📋 Event Registration Tool
 
-### 02. Event Registration Tool
+`Business Automation` `Event Operations` `HTML`
 
-**Business Automation | Event Management**
+A digital registration application designed to streamline participant registration and structured event data collection.
 
-A digital registration tool designed to simplify participant registration and event-related data collection.
+### 💬 Loop Feedback
 
-**Technology:** HTML
+`Customer Experience` `Business Operations` `PHP`
 
-### 03. Loop Feedback
+A digital feedback collection solution designed to support structured feedback management and continuous improvement.
 
-**Customer Experience | Business Operations**
-
-A digital feedback collection tool designed to support structured feedback management and continuous improvement.
-
-**Technology:** PHP
-
-> The applications above are proprietary business projects. Source code is maintained in private repositories to respect company intellectual property and confidentiality.
+> These applications are proprietary business projects. Source code remains private to protect company intellectual property and confidentiality.
 
 ---
 
-## Product Management Experience
+## Product Leadership
 
 ### Hop.Wellness — B2B ERP SaaS
 
 **Product Manager | January 2025 – February 2026**
 
-Led the product roadmap and delivery of a multi-platform wellness technology solution covering:
+Led product strategy, roadmapping and cross-functional delivery for a multi-platform wellness technology ecosystem.
 
-- Business Web Dashboard
-- Customer Application
-- Staff Application
-- Web Booking Widget
+| Web Dashboard | Customer App | Staff App | Web Widget |
+| :---: | :---: | :---: | :---: |
+| 🖥️ | 📱 | 👥 | 📅 |
 
-Worked across product strategy, requirements, user research, engineering coordination, Agile delivery and monetisation.
+**Selected business outcomes**
 
-Selected outcomes:
-
-- Led a 10–12 member cross-functional team
+- Led a 10–12 member engineering, QA and design team
 - Supported deployment across 5+ pilot clients
 - Reduced manual coordination efforts by approximately 20%
-- Drove approximately 8–10% MoM revenue growth for pilot clients through monetisation-focused initiatives
+- Drove approximately 8–10% month-over-month revenue growth for pilot clients through monetisation-focused initiatives
 
 ---
 
-## Career Highlights
+## Professional Expertise
 
-| Area | Experience |
-| --- | --- |
-| Professional Experience | 3+ Years |
-| B2B Project Portfolios Managed | AED 1.3M+ |
-| Cross-Functional Team Leadership | 10–12 Members |
-| Concurrent B2B Projects | 40+ at Benchkart |
-| Product Experience | B2B SaaS, ERP and Marketplaces |
-
----
-
-## Skills & Tools
-
-**Product Management**
-
-Product Roadmapping · Requirements Analysis · Agile · Scrum · User Research · Product Strategy
-
-**Project & Program Management**
-
-Cross-Functional Delivery · Vendor Management · Stakeholder Management · Process Optimisation
-
-**Business & Commercial**
-
-Account Management · Strategic Partnerships · Monetisation · Upselling · Cross-Selling
-
-**Technologies & Tools**
-
-TypeScript · PHP · HTML · GitHub · Power BI · Excel · Zoho CRM
+| Domain | Capabilities |
+| :--- | :--- |
+| Product | Roadmapping, Requirements Analysis, User Research, Agile, Scrum |
+| Program & Delivery | Cross-functional Delivery, Vendor Management, Stakeholder Management |
+| Business | Account Management, Partnerships, Monetisation, Commercial Strategy |
+| Operations | Process Optimisation, Business Automation, Digital Transformation |
+| Analytics | Data Analysis, Business Intelligence, Data-driven Decision-making |
 
 ---
 
-## Education
+## Technologies & Tools
+
+**Technologies used in my application projects**
+
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**Business & Analytics**
+
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black)
+![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logoColor=white)
+![Zoho CRM](https://img.shields.io/badge/Zoho%20CRM-E42527?style=flat-square&logoColor=white)
+
+---
+
+## Education & Certifications
 
 - MBA, International Business — Curtin University Dubai (Ongoing)
 - B.Tech, Information Technology — Guru Gobind Singh Indraprastha University
-
-## Certifications
-
 - Lean Six Sigma Green Belt
 - IBM Data Analyst Professional
 - Microsoft Certified: Power BI Data Analyst Associate
 
 ---
 
-## Connect with Me
+<p align="center">
+<i>Understanding business. Building products. Delivering outcomes.</i>
+</p>
 
-I'm interested in connecting with professionals working across product management, business operations, technology and digital transformation.
-
-[LinkedIn — Lakshya Jain](https://www.linkedin.com/in/lakshya-jain-23b843210/)
+<p align="center">
+<a href="https://www.linkedin.com/in/lakshya-jain-23b843210/">Let's connect on LinkedIn</a>
+</p>
