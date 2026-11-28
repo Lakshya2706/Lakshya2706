@@ -5,7 +5,7 @@ Product Management | Technology | Business Strategy
 </h3>
 
 <p align="center">
-From business problems to working digital products.
+From business problems to working digital products
 </p>
 
 <p align="center">
@@ -22,9 +22,9 @@ From business problems to working digital products.
 
 ## About Me
 
-Product, Project and Program Management professional with 3+ years of experience across B2B SaaS, ERP, digital marketplaces and technology-enabled business operations.
+Product, Project and Program Management professional with 3+ years of experience across B2B SaaS, ERP, digital marketplaces and technology-enabled business operations
 
-I combine product strategy, commercial understanding and hands-on product building to turn real-world business challenges into practical digital solutions.
+I combine product strategy, commercial understanding and hands-on product building to turn real-world business challenges into practical digital solutions
 
 | Experience | Career Highlights |
 | :--- | :--- |
@@ -52,15 +52,15 @@ A mobile- and tablet-friendly clinical assessment application designed to simpli
 
 `Business Automation` `Event Operations` `HTML`
 
-A digital registration application designed to streamline participant registration and structured event data collection.
+A digital registration application designed to streamline participant registration and structured event data collection
 
 ### 💬 Loop Feedback
 
 `Customer Experience` `Business Operations` `PHP`
 
-A digital feedback collection solution designed to support structured feedback management and continuous improvement.
+A digital feedback collection solution designed to support structured feedback management and continuous improvement
 
-> These applications are proprietary business projects. Source code remains private to protect company intellectual property and confidentiality.
+> These applications are proprietary business projects. Source code remains private to protect company intellectual property and confidentiality
 
 ---
 
@@ -70,7 +70,7 @@ A digital feedback collection solution designed to support structured feedback m
 
 **Product Manager | January 2025 – February 2026**
 
-Led product strategy, roadmapping and cross-functional delivery for a multi-platform wellness technology ecosystem.
+Led product strategy, roadmapping and cross-functional delivery for a multi-platform wellness technology ecosystem
 
 | Web Dashboard | Customer App | Staff App | Web Widget |
 | :---: | :---: | :---: | :---: |
@@ -78,7 +78,7 @@ Led product strategy, roadmapping and cross-functional delivery for a multi-plat
 
 **Selected business outcomes**
 
-- Led a 10–12 member engineering, QA and design team
+- Led a 10-12 member engineering, QA and design team
 - Supported deployment across 5+ pilot clients
 - Reduced manual coordination efforts by approximately 20%
 - Drove approximately 8–10% month-over-month revenue growth for pilot clients through monetisation-focused initiatives
