@@ -20,6 +20,17 @@ From business problems to working digital products
 
 ---
 
+<p align="center">
+<a href="#about-me">About</a> •
+<a href="#selected-products--applications">Projects</a> •
+<a href="#product-leadership">Experience</a> •
+<a href="#professional-expertise">Expertise</a> •
+<a href="#technologies--tools">Toolkit</a> •
+<a href="#education--certifications">Education</a>
+</p>
+
+---
+
 ## About Me
 
 Product, Project and Program Management professional with 3+ years of experience across B2B SaaS, ERP, digital marketplaces and technology-enabled business operations
@@ -187,18 +198,42 @@ Led product strategy, roadmapping and cross-functional delivery for a multi-plat
 
 ## Technologies & Tools
 
-**Technologies used in my application projects**
+**Frontend Development**
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+[![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)](https://react.dev/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
+[![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+**Backend & Database**
+
+[![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)](https://www.php.net/)
+[![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square)](https://developers.cloudflare.com/d1/)
+[![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square)](https://developers.google.com/apps-script)
+
+**Infrastructure & Deployment**
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/)
+[![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)](https://github.com/features/actions)
+[![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square)](https://developers.cloudflare.com/workers/)
+[![cPanel](https://img.shields.io/badge/cPanel-FF6C2C?style=flat-square)](https://cpanel.net/)
+
+**AI-Assisted Development**
+
+[![ChatGPT](https://img.shields.io/badge/ChatGPT-343541?style=flat-square)](https://chatgpt.com/)
+[![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square)](https://openai.com/codex/)
+[![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square)](https://claude.ai/)
 
 **Business & Analytics**
 
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black)
-![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logoColor=white)
-![Zoho CRM](https://img.shields.io/badge/Zoho%20CRM-E42527?style=flat-square&logoColor=white)
+[![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logoColor=black)](https://www.microsoft.com/en-us/power-platform/products/power-bi)
+[![Excel](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logoColor=white)](https://www.microsoft.com/en-us/microsoft-365/excel)
+[![Google Sheets](https://img.shields.io/badge/Google%20Sheets-188038?style=flat-square)](https://workspace.google.com/products/sheets/)
+[![Zoho CRM](https://img.shields.io/badge/Zoho%20CRM-E42527?style=flat-square)](https://www.zoho.com/crm/)
+
+*Technologies and tools used across my product development, AI-assisted implementation and professional experience.*
 
 ---
 
