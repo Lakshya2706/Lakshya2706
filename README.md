@@ -48,16 +48,6 @@ I combine product strategy, commercial understanding and hands-on product buildi
 
 ## Selected Products & Applications
 
-| Product | Domain | Status |
-| :--- | :--- | :--- |
-| 🩺 Osteopathic Assessment Tool | HealthTech | 🟢 Deployed |
-| 📋 Event Registration Tool | Business Automation | 🟢 Live |
-| 🔄 Loop | Product Operations | 🟢 In Use |
-
-*Selected proprietary business applications developed through hands-on, AI-assisted product development.*
-
----
-
 ### 🩺 Bliss Now — Osteopathic Assessment Tool
 
 `HealthTech` `Clinical Digitisation` `AI-Assisted Development`
