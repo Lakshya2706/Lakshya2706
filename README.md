@@ -1,8 +1,12 @@
 <h1 align="center">Lakshya Jain</h1>
 
 <h3 align="center">
-Product Management | Technology | Business Strategy
+Product | Project | Program Management
 </h3>
+
+<p align="center">
+HealthTech | B2B SaaS &amp; ERP | Business Operations | Digital Transformation
+</p>
 
 <p align="center">
 From business problems to working digital products
@@ -33,9 +37,13 @@ From business problems to working digital products
 
 ## About Me
 
-Product, Project and Program Management professional with 3+ years of experience across B2B SaaS, ERP, digital marketplaces and technology-enabled business operations
+Product, Project and Program Management professional with 3+ years of experience across HealthTech, B2B SaaS, ERP and digital marketplaces.
 
-I combine product strategy, commercial understanding and hands-on product building to turn real-world business challenges into practical digital solutions
+My experience spans product strategy, healthcare operations, enterprise software implementation, commercial management, business automation and technology-led transformation.
+
+I combine business understanding, product leadership and hands-on technical execution to design, develop and deploy practical digital solutions that address real-world business challenges.
+
+Currently based in Dubai, pursuing an MBA in International Business at Curtin University.
 
 | Experience | Career Highlights |
 | :--- | :--- |
@@ -163,6 +171,25 @@ End-to-end product ownership, requirements definition, workflow design, AI-assis
 
 ---
 
+### Healthcare Product Development & Digital Transformation
+
+`HealthTech` `Product Development` `Healthcare Operations`
+
+**Ongoing Initiatives**
+
+Working across healthcare operations, strategic product development and technology management, translating business requirements into functional digital solutions.
+
+- Product requirements and development coordination for an integrated wellness and fitness membership platform
+- Independent development and deployment of digital applications
+- Clinical workflow digitisation, CRM and business automation
+- Enterprise software implementation and system integration
+- Developer coordination, vendor management and UAT
+- SOP development, staff training and technology operations
+
+My application portfolio continues to expand as I identify new business challenges and develop solutions to address them.
+
+---
+
 ## Product Leadership
 
 ### Hop.Wellness — B2B ERP SaaS
@@ -188,10 +215,12 @@ Led product strategy, roadmapping and cross-functional delivery for a multi-plat
 
 | Domain | Capabilities |
 | :--- | :--- |
-| Product | Roadmapping, Requirements Analysis, User Research, Agile, Scrum |
-| Program & Delivery | Cross-functional Delivery, Vendor Management, Stakeholder Management |
-| Business | Account Management, Partnerships, Monetisation, Commercial Strategy |
-| Operations | Process Optimisation, Business Automation, Digital Transformation |
+| Product & Strategy | Product Roadmapping, Product Development, Requirements Analysis, Agile, Scrum, Go-to-Market Strategy |
+| Project & Program Management | Cross-functional Delivery, Stakeholder Management, Vendor Management, SLA Management |
+| Healthcare Operations | Clinical Workflow Digitisation, SOP Development, Staff Training, Enterprise Software Implementation |
+| Business & Commercial | Key Account Management, Strategic Partnerships, Monetisation, Commercial Negotiations |
+| Digital Transformation | Business Automation, System Integration, AI-Assisted Development, UAT |
+| Technology Operations | IT Infrastructure, Hosting, Deployment, Software Administration, Technical Troubleshooting |
 | Analytics | Data Analysis, Business Intelligence, Data-driven Decision-making |
 
 ---
@@ -205,6 +234,14 @@ Led product strategy, roadmapping and cross-functional delivery for a multi-plat
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
 [![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+
+**Healthcare & Enterprise Systems**
+
+[![Mindbody](https://img.shields.io/badge/Mindbody-Healthcare%20%26%20Wellness-2457C5?style=flat-square)](https://www.mindbodyonline.com/)
+
+`MedicoPlus` `CRM` `ERP` `WhatsApp Business` `Meta Business Suite`
+
+Experience across enterprise software implementation, system configuration, operational workflow alignment, integration and business process automation.
 
 **Backend & Database**
 
