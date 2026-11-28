@@ -1,4 +1,4 @@
-<img width="468" height="12" alt="image" src="https://github.com/user-attachments/assets/2e89ecb6-1e67-4e15-b1b8-d4785b482431" /><img width="468" height="33" alt="image" src="https://github.com/user-attachments/assets/38842755-e8ac-4875-9538-ab8f1f336fac" /><h1 align="center">Lakshya Jain</h1>
+<h1 align="center">Lakshya Jain</h1>
 
 <h3 align="center">
 Product | Project | Program Management
