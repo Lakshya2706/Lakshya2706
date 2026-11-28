@@ -42,26 +42,18 @@ I combine product strategy, commercial understanding and hands-on product buildi
 `HealthTech` `Clinical Digitisation` `AI-Assisted Development`
 
 ![Status](https://img.shields.io/badge/Status-Deployed%20%7C%20Under%20Refinement-2E8B57?style=flat-square)
-![Source](https://img.shields.io/badge/Source%20Code-Private-555555?style=flat-square)
+![Source](https://img.shields.io/badge/Source_Code-Private-555555?style=flat-square)
 
-A responsive clinical assessment web application developed for Bliss Now Integrative Clinic to replace paper-based osteopathic consultations with a structured digital workflow.
-
-**Business Challenge**
-
-Paper-based assessments were time-consuming to complete and difficult to organise, retrieve and share. Practitioners needed an accessible digital solution optimised for tablets and mobile devices.
+A responsive web application developed for Bliss Now Integrative Clinic to replace paper-based osteopathic assessments with a structured digital clinical workflow.
 
 **Key Features**
-
-- Guided digital clinical assessment forms
-- Automatic patient age calculation
-- Interactive body charts with colour-coded symptom mapping
-- Searchable client records
-- Excel-compatible CSV data export
-- Printable PDF clinical reports
+- Guided clinical assessments and interactive colour-coded symptom mapping
+- Automatic age calculation and searchable client records
+- CSV data export and printable PDF reports
 
 **My Contribution**
 
-Led the end-to-end development of the application, from analysing existing paper forms and defining product requirements to interface design, AI-assisted implementation, deployment and iterative refinement based on practitioner feedback.
+End-to-end product ownership, requirements analysis, UI/UX design, AI-assisted development, deployment and iterative refinement based on practitioner feedback.
 
 **Technology Stack**
 
@@ -75,15 +67,7 @@ Led the end-to-end development of the application, from analysing existing paper
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square)
 
-**Current Status**
-
-Deployed and positively reviewed by the clinic's osteopath. Currently undergoing practitioner-led refinement for clinical use.
-
-**Next Phase**
-
-Development of a dedicated follow-up assessment module aligned with the practitioner's clinical requirements.
-
-*Proprietary business application. Source code and clinical data remain confidential.*
+*Proprietary application. Source code and clinical data remain confidential.*
 
 ---
 
