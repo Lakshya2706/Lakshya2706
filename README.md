@@ -37,16 +37,55 @@ I combine product strategy, commercial understanding and hands-on product buildi
 
 ## Selected Products & Applications
 
-### 🩺 Osteopathic Assessment Tool
+### 🩺 Bliss Now — Osteopathic Assessment Tool
 
-`HealthTech` `Clinical Digitisation` `TypeScript`
+`HealthTech` `Clinical Digitisation` `AI-Assisted Development`
 
-A mobile- and tablet-friendly clinical assessment application designed to simplify osteopathic consultations and documentation.
+![Status](https://img.shields.io/badge/Status-Deployed%20%7C%20Under%20Refinement-2E8B57?style=flat-square)
+![Source](https://img.shields.io/badge/Source%20Code-Private-555555?style=flat-square)
 
-- Structured digital assessments
-- Interactive body mapping
-- Symptom documentation
-- Clinical report export
+A responsive clinical assessment web application developed for Bliss Now Integrative Clinic to replace paper-based osteopathic consultations with a structured digital workflow.
+
+**Business Challenge**
+
+Paper-based assessments were time-consuming to complete and difficult to organise, retrieve and share. Practitioners needed an accessible digital solution optimised for tablets and mobile devices.
+
+**Key Features**
+
+- Guided digital clinical assessment forms
+- Automatic patient age calculation
+- Interactive body charts with colour-coded symptom mapping
+- Searchable client records
+- Excel-compatible CSV data export
+- Printable PDF clinical reports
+
+**My Contribution**
+
+Led the end-to-end development of the application, from analysing existing paper forms and defining product requirements to interface design, AI-assisted implementation, deployment and iterative refinement based on practitioner feedback.
+
+**Technology Stack**
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Vinext](https://img.shields.io/badge/Vinext-000000?style=flat-square)
+![Cloudflare Workers](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Cloudflare D1](https://img.shields.io/badge/Cloudflare%20D1-F38020?style=flat-square)
+![Drizzle ORM](https://img.shields.io/badge/Drizzle%20ORM-374151?style=flat-square)
+![jsPDF](https://img.shields.io/badge/jsPDF-BB3333?style=flat-square)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![OpenAI Codex](https://img.shields.io/badge/OpenAI%20Codex-412991?style=flat-square)
+
+**Current Status**
+
+Deployed and positively reviewed by the clinic's osteopath. Currently undergoing practitioner-led refinement for clinical use.
+
+**Next Phase**
+
+Development of a dedicated follow-up assessment module aligned with the practitioner's clinical requirements.
+
+*Proprietary business application. Source code and clinical data remain confidential.*
+
+---
 
 ### 📋 Event Registration Tool
 
