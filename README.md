@@ -5,7 +5,7 @@ Product | Project | Program Management
 </h3>
 
 <p align="center">
-HealthTech | B2B SaaS &amp; Multi-Platform ERP | Business Growth & Operations | Vendor & SLA Management
+Product & Program Management | HealthTech | B2B SaaS & ERP | Business Operations | Vibe Coding & AI-Assisted Development | MBA Candidate
 </p>
 
 <p align="center">
@@ -41,7 +41,9 @@ Product, Project and Program Management professional with 3+ years of experience
 
 My experience spans product strategy, healthcare operations, enterprise software implementation, commercial management, business automation and technology-led transformation.
 
-I combine business understanding, product leadership and hands-on technical execution to design, develop and deploy practical digital solutions that address real-world business challenges.
+Beyond traditional product management, I leverage Vibe Coding and AI-assisted development to independently design, build and deploy functional digital products using tools such as ChatGPT, OpenAI Codex and Claude.
+
+My approach combines business requirements, product thinking, UI/UX, AI-assisted implementation, system integration, testing and deployment.
 
 Currently based in Dubai, pursuing an MBA in International Business at Curtin University.
 
@@ -173,7 +175,7 @@ End-to-end product ownership, requirements definition, workflow design, AI-assis
 
 ### Healthcare Product Development & Digital Transformation
 
-`HealthTech` `Product Development` `Healthcare Operations`
+`HealthTech` `Product Development` `Healthcare Operations` `Clinical Digitisation` `Vibe Coding` `AI-Assisted Development`
 
 **Ongoing Initiatives**
 
